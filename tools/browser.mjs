@@ -119,7 +119,15 @@ async function run(engine, notebook) {
       await poll(browser, changed);
     }
     assert.equal(await browser.eval(async () => (await (await window.pluto).session.boot()).downloaded), 0);
-    console.log(engine, notebook, 'offline reload with both origins stopped, zero downloads');
+    assert.ok(await browser.eval(async () => {
+      const link = document.querySelector('#notebooks a[href="./THIRD-PARTY-NOTICES.html"]');
+      const response = await fetch(link.href);
+      const text = await response.text();
+      return response.ok && text.includes('Copyright (c) 2020-2026 the Pluto.jl authors') &&
+        text.includes('Jon Malmaud') && text.includes('Copyright Executable Books Project') &&
+        !text.includes('vmsg.wasm') && !document.getElementById('vmsg-wasm');
+    }), 'The offline notebook must retain its source and frontend notices');
+    console.log(engine, notebook, 'offline reload with both origins stopped, zero downloads, notices available');
   } catch (error) {
     if (browser) console.error(await browser.eval(() => document.querySelector('#boot-log')?.textContent.slice(-1000)).catch(() => null));
     throw error;

@@ -42,12 +42,37 @@ try {
     assert.equal(d.producer.source, digest(await readFile(path + 'source.json')));
     assert.equal(d.name, name);
     assert.equal(d.version, pin.version);
+    const frontend = d.files.filter(f => f.role === 'frontend');
+    assert.ok(!frontend.some(f => f.path.endsWith('.wasm')), 'Unexpected audio or executable frontend module');
+    assert.doesNotMatch(await readFile('frontend/index.html', 'utf8'), /vmsg/i);
+    const external = frontend.filter(f => !localFiles.includes(f.path));
+    assert.deepEqual(Object.fromEntries(external.map(f => [f.path, f.sha256])),
+      Object.fromEntries(Object.entries(assets).map(([key, v]) => [key, v.sha256])));
+    for (const { path } of external) {
+      assert.ok(assets[path].component);
+      if (/\.woff2?$/.test(path)) {
+        const font = assets[path];
+        assert.ok(font.copyright && font.version && font.font);
+        assert.ok(['OFL-1.1', 'Apache-2.0'].includes(font.license));
+      }
+    }
+    const notice = d.files.find(f => f.role === 'notice');
+    assert.equal(notice.path, 'THIRD-PARTY-NOTICES.html');
+    if (process.argv[2]) {
+      const body = await readFile(join(process.argv[2], name, notice.path), 'utf8');
+      assert.equal(digest(body), notice.sha256);
+      assert.doesNotMatch(body, /vmsg\.\w+\.wasm|vmsg\.wasm|runtime notice pending/i);
+      for (const file of notices) {
+        const text = await readFile(file, 'utf8');
+        assert.ok(body.includes(text.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;')), file);
+      }
+    }
     assert.equal(d.launch.home.seed, '/depot');
     assert.equal(d.launch.env.PLUTO_PORT, String(d.features.server.port));
     assert.equal(d.launch.env.PLUTO_NOTEBOOK, '/home/web/' + (name === 'pluto-plants' ? 'Plant growth.jl' : 'Welcome.jl'));
     for (const f of d.files) {
       objectKey(f);
-      if (['index.html', 'startup.css', 'startup.mjs'].includes(f.path)) assert.equal(f.sha256, digest(await readFile('frontend/' + f.path)));
+      if (localFiles.includes(f.path)) assert.equal(f.sha256, digest(await readFile('frontend/' + f.path)));
     }
     console.log(name, d.files.length, d.totalBytes, pin.sha256);
   }

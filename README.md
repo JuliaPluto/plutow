@@ -6,7 +6,7 @@
 
 ## Open Welcome
 
-Use desktop Chromium or Firefox with WebAssembly JSPI, Memory64 and Table64. We recommend at least 8 GB of RAM. On a first Chromium visit, expect about **987 MB** from the mirror for Welcome or **990 MB** for Plant growth. Use a dedicated origin for trusted notebooks. Cell output can run JavaScript on that origin.
+Use desktop Chromium or Firefox with WebAssembly JSPI, Memory64 and Table64. We recommend at least 8 GB of RAM. On a first Chromium visit, expect about **987 MB** from the mirror for Welcome or **990 MB** for Plant growth. Audio recording is unavailable. Use a dedicated origin for trusted notebooks. Cell output can run JavaScript on that origin.
 
 Use Node 24 and Python 3. From this checkout with [the two dependencies installed](https://github.com/JuliaPluto/plutow/blob/main/docs/contributing.md), create a new directory and copy the example.
 

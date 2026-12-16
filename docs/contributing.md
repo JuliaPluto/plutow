@@ -9,6 +9,8 @@ ln -s "$TS/packages/repl" node_modules/@julialang/repl
 node tools/check.mjs
 ```
 
+The registry-based CI install requires both 0.2.0 releases. Until they are published, use the links above or install the three local tarballs together offline.
+
 The loader uses the core session directly. Both packages are dependencies, though notebook pages do not attach a terminal.
 
 | Task | Files | Check |
@@ -31,7 +33,7 @@ Repeat with `--notebook plants`. The [fixture](../tools/browser.mjs) checks the 
 
 ## Package and mirror
 
-Once matching dependencies are published, [CI](../.github/workflows/) installs them with `npm install --ignore-scripts`. With either installation, run `node --check browser/pluto.js`, `node tools/check.mjs`, `npm pack --ignore-scripts` and `python3 tools/privacy-check.py *.tgz`. Check the packed files and third-party notices. Verify that `distributions/catalogue.json`, `distributions/release-candidates.json` and each `pin.json` agree with their reviewed descriptors.
+Once matching dependencies are published, [CI](../.github/workflows/) installs them with `npm install --ignore-scripts`. With either installation, run `node --check browser/pluto.js`, `node tools/check.mjs`, `npm pack --ignore-scripts` and `python3 tools/privacy-check.py *.tgz`. Run `node tools/check.mjs "$STAGE"` to compare both staged notice pages with the package files. Check the packed files and third-party notices. Verify that `distributions/catalogue.json`, `distributions/release-candidates.json` and each `pin.json` agree with their reviewed descriptors.
 
 **Deploy the updated Worker before uploading either notebook.** The [Worker configuration](https://github.com/JuliaWASM/ts/blob/main/tools/edge/worker/wrangler.toml) sets `ADDITIONAL_RELEASES` to `pluto-welcome,pluto-plants`. The matching Worker serves the editor scripts, styles, images and fonts with their required MIME types. Use the matching edge tools with **Pluto’s** catalogue and approvals. From the Pluto root, preview the upload without applying changes.
 

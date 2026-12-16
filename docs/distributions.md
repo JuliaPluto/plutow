@@ -15,8 +15,8 @@ For `2026.12.16-rc1` the [catalogue](../distributions/catalogue.json) enables th
 
 | Pin | Files | File bytes | Descriptor | Complete offline |
 | --- | ---: | ---: | ---: | ---: |
-| [Welcome](../distributions/pluto-welcome/pin.json) | 145 | 995,203,790 | 75,679 | 995,279,469 |
-| [Plant growth](../distributions/pluto-plants/pin.json) | 145 | 995,202,224 | 75,688 | 995,277,912 |
+| [Welcome](../distributions/pluto-welcome/pin.json) | 144 | 994,491,668 | 75,509 | 994,567,177 |
+| [Plant growth](../distributions/pluto-plants/pin.json) | 144 | 994,490,102 | 75,518 | 994,565,620 |
 
 Each includes 7,023 guest files. The largest object is `img/code-00.wasm` at 33,554,395 bytes. Both declare 10,581 initial memory pages (693,436,416 bytes) and a maximum of 262,144 pages (16 GiB). Actual RAM use also includes compilation and application growth. A first Chromium visit downloads about 987 MB from the mirror for Welcome or 990 MB for Plant growth. The [browser fixture](contributing.md#browser-fixture) measures response bodies through initial rendering, separately from a complete offline save.
 
@@ -24,10 +24,10 @@ These are cold response body bytes from one loopback run per browser with a fres
 
 | Browser | Notebook | Site bytes | Mirror bytes | Mirror GETs |
 | --- | --- | ---: | ---: | ---: |
-| Chromium 153 | Welcome | 725,297 | 986,974,230 | 62 |
-| Chromium 153 | Plant growth | 725,295 | 989,765,986 | 62 |
-| Firefox 161 | Welcome | 725,297 | 986,978,261 | 64 |
-| Firefox 161 | Plant growth | 725,295 | 990,857,373 | 65 |
+| Chromium 153 | Welcome | 728,001 | 986,974,079 | 62 |
+| Chromium 153 | Plant growth | 727,999 | 989,771,775 | 63 |
+| Firefox 161 | Welcome | 728,001 | 986,978,110 | 64 |
+| Firefox 161 | Plant growth | 727,999 | 990,857,222 | 65 |
 
 Chromium 153 and Firefox 161 on aarch64 Linux ran both notebooks without cross-origin isolation. Use a desktop with at least 8 GB of RAM and several GB of free memory and storage. The images require JSPI, Memory64, Table64, exception references, tail calls, SIMD, bulk memory, reference types, workers and Web Crypto. Safari and mobile support are unverified.
 
@@ -58,6 +58,10 @@ The browser build splits code from initial memory data. The assembler packs them
 ## Package the notebooks
 
 With matching dependencies installed, set `SITE` to the assembled image and frontend directory and `STAGE` to a new directory. Run `bash tools/build.sh "$SITE" "$STAGE"`. The [packaging script](../tools/build.sh) combines `frontend/` with the assembled `pluto/` editor, Plotly modules and notices. Supply `packaging.json`, `img/` and `fs/` in `$SITE` for Welcome and in `$SITE/notebooks/plants` for Plant growth. Put `pluto/`, `plotly-2.34.0.mjs`, `plotly-lodash.mjs` and `THIRD-PARTY-NOTICES.html` in `$SITE`. It passes each source recipe, image and frontend to `julia-distribution build`.
+
+[Frontend assembly](../tools/frontend.mjs) copies only the 100 external files in the [reviewed inventory](../licenses/assets.json) and checks each digest. The Pluto 1.1.0 offline editor has local font URLs and a modified output renderer. The audio encoder is excluded. Keep the matching [editor](../licenses/editor.txt), [plotting](../licenses/plots.txt) and [source](../licenses/sources.txt) notices in the repository and package. Review changes to the component, version, upstream URL, copyright, licence and digest together.
+
+The input notice page contains runtime notices, an editor and plotting section, then Julia package notices. The assembler checks the exact digest of the old middle section before replacing it with the reviewed files, including the asset inventory. A different assembly requires reviewing those boundaries and updating the expected digest. Preserve the runtime and package sections. Run `node tools/check.mjs "$STAGE"` to compare both outputs with the site and repository.
 
 Use Node 24 and the exact `@julialang/juliaw` 0.2.0 CLI. The descriptor includes its producer version. A different CLI can change the digest without changing any image files. Verify and compare each result with its reviewed descriptor before publishing.
 

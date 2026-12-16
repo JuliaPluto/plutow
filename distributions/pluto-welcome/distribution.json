@@ -2089,8 +2089,8 @@
   },
   {
    "path": "index.html",
-   "size": 9892,
-   "sha256": "1a4041fef5aa69d26e76ac0f796d0e91f8142a20d1e5c2d60aac7d408d8b498f",
+   "size": 9911,
+   "sha256": "bcf5482a9ecd052adaf6b53b99f7925d6c80b1d1054146095d21cdc32d7af7ac",
    "role": "frontend"
   },
   {
@@ -2694,12 +2694,6 @@
    "role": "frontend"
   },
   {
-   "path": "pluto/vmsg.56bb9389.wasm",
-   "size": 152799,
-   "sha256": "e5106c7caf8c335f11990746ad8a732adcfcff1233ceba7fb815411b76e7dbc0",
-   "role": "frontend"
-  },
-  {
    "path": "plotly-2.34.0.mjs",
    "size": 3740861,
    "sha256": "be39d287b94860e1f8a695c0e3f3bde66e071b9d00708910883cae6eb3920a25",
@@ -2713,12 +2707,12 @@
   },
   {
    "path": "THIRD-PARTY-NOTICES.html",
-   "size": 2479150,
-   "sha256": "2e88da1e55ec6cfc2e94f58a143479658fbb95e59337863f862489188d4e7c5f",
+   "size": 1919808,
+   "sha256": "65d9a0d87c9a00c5d874c5f8bb7b0a3647a54a744fef8494014389f00e313e92",
    "role": "notice"
   }
  ],
- "totalBytes": 995203790,
+ "totalBytes": 994491668,
  "producer": {
   "tool": "@julialang/juliaw/bin/julia-distribution 0.2.0",
   "source": "184dfde82c526e905b091ea5bd1613e249bf1bec1f6c2508c93bcd98185a8a67"

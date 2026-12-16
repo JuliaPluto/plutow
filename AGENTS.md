@@ -23,5 +23,5 @@ Welcome must rerun an edit from 2 to 42 and retain it offline. Use `--notebook p
 
 - Keep the notebook paths, shared home, image-keyed depot seed, port 1234, server readiness line and editor routes aligned. A ready editor can still have running cells.
 - Use producer 0.2.0 for the recorded pins. Review descriptor bytes, frontend assets, notices, pins, catalogue and approvals together. Keep image files, generated sites and archives out of Git.
-- Preserve both kit dependencies. Update the shell list and revision with site changes. Keep README links usable outside the checkout.
+- Preserve both kit dependencies. Retain source and frontend licences in the package, generated site and staged notice page. Check `licenses/assets.json` against both descriptors with `node tools/check.mjs "$STAGE"`. Update the shell list and revision with site changes. Keep README links usable outside the checkout.
 - [Deploy the Worker before notebook upload](docs/contributing.md#package-and-mirror). Verify the hosted pins before announcing availability. Keep [security guidance](docs/security.md) linked from the README.

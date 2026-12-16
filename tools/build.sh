@@ -6,7 +6,7 @@ mkdir "$stage"
 assets=$(mktemp -d)
 trap 'rm -rf "$assets"' EXIT
 cp -R frontend/. "$assets/"
-cp -R "$site"/{pluto,plotly-2.34.0.mjs,plotly-lodash.mjs,THIRD-PARTY-NOTICES.html} "$assets/"
+node tools/frontend.mjs "$site" "$assets"
 for slug in welcome plants; do
     image=$site
     if [[ $slug == plants ]]; then image=$site/notebooks/plants; fi

@@ -10,7 +10,7 @@ import tarfile
 
 RULES = {
     "machine path": re.compile(
-        rb'(?:[/]home[/](?!web(?:[/":\x27\s]|$)|user(?:[/":\x27\s]|$))'
+        rb'(?:[/]home[/](?!web(?:[/":\x27\x60\s]|$)|user(?:[/":\x27\s]|$))'
         rb'|[/]Users[/]|[/]mnt[/]|[A-Za-z]:\\Users\\|file:[/]{3})'),
     "URL credentials": re.compile(rb'https?://[^/\s"\x27<>]+:[^/\s"\x27<>]+@', re.I),
     "private key": re.compile(rb'-----BEGIN (?:OPENSSH |RSA |EC |DSA |ENCRYPTED )?PRIVATE KEY-----'),

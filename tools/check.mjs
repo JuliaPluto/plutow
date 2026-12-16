@@ -8,6 +8,9 @@ import { validateDescriptor } from '@julialang/juliaw/descriptor';
 
 const json = async file => JSON.parse(await readFile(file));
 const digest = data => createHash('sha256').update(data).digest('hex');
+const notices = ['LICENSE.md', 'NOTICE.md', 'licenses/sources.txt', 'licenses/editor.txt', 'licenses/plots.txt', 'licenses/assets.json'];
+const localFiles = ['index.html', 'startup.css', 'startup.mjs'];
+const assets = await json('licenses/assets.json');
 const catalogue = await json('distributions/catalogue.json');
 const approved = await json('distributions/release-candidates.json');
 assert.deepEqual(Object.keys(catalogue).sort(), ['pluto-plants', 'pluto-welcome']);
@@ -15,6 +18,13 @@ const dir = await mkdtemp(join(tmpdir(), 'site-'));
 try {
   const site = join(dir, 'site');
   execFileSync(process.execPath, ['tools/site.mjs', site]);
+  for (const file of notices) {
+    assert.deepEqual(await readFile(join(site, file)), await readFile(file));
+  }
+  for (const [file, installed] of [['LICENSE.md', 'KIT-LICENSE.md'], ['NOTICE.md', 'KIT-NOTICE.md'], ['browser/host/LICENSE.md', 'host/LICENSE.md']]) {
+    const source = new URL(file, import.meta.resolve('@julialang/juliaw/package.json'));
+    assert.deepEqual(await readFile(join(site, installed)), await readFile(source));
+  }
   const { descriptorKey, objectKey } = await import(join(site, 'src/edge-layout.mjs'));
   const { selection, shellURLs } = await import(join(site, 'src/site.mjs'));
   for (const url of shellURLs('https://example.org/demo/').slice(1)) await readFile(join(site, new URL(url).pathname.slice('/demo/'.length)));

@@ -1,16 +1,25 @@
 # Notices and sources
 
-The adapter, startup shell, workloads and guest server are adapted from the browser Pluto starter pages assembled on 2026-12-16. Their source inputs are under `frontend/` and `recipe/` in [JuliaPluto/plutow](https://github.com/JuliaPluto/plutow). The browser kit comes from [JuliaWASM/ts](https://github.com/JuliaWASM/ts) under the MIT licence. Keep the WASI host licence included in the copied kit.
+The [browser adapter, starter pages, server and recipes](https://github.com/JuliaPluto/plutow) ship as part of the 0.1.0 preview. Copyright © 2026 Panagiotis Georgakopoulos and contributors. See [LICENSE.md](LICENSE.md). The notebook examples and server use the 2026-12-16 starter sources. Keep the following files with copies of this package and the site it generates.
 
-The descriptor pins the matching assembled frontend by file, including the following components.
+## Copied source and artwork
 
-| Files | Upstream | Licence |
+The [source licence file](licenses/sources.txt) includes the copyright and permission texts from the trees pinned in the image manifest.
+
+| Material | Source | Licence |
 | --- | --- | --- |
-| Editor JavaScript, styles and icons | [Pluto.jl 1.1.0](https://github.com/JuliaPluto/Pluto.jl/tree/v1.1.0), copyright 2020–2026 the Pluto.jl authors | MIT |
-| Plotting module | [Plotly.js 2.34.0](https://github.com/plotly/plotly.js/tree/v2.34.0) | MIT |
-| Plotting utility module | [Lodash 4.17.21](https://github.com/lodash/lodash/tree/4.17.21) | MIT |
-| Math typesetting | [MathJax 3.2.2](https://github.com/mathjax/MathJax/tree/3.2.2) | Apache-2.0 |
-| Fonts | [JuliaMono 0.062](https://github.com/cormullion/juliamono/tree/0.062), [Vollkorn](https://github.com/fonsp/Vollkorn-Typeface/tree/1) | OFL-1.1 |
-| Audio module | [vmsg 0.4.0](https://www.npmjs.com/package/vmsg/v/0.4.0) | CC0-1.0 |
+| Editor HTML, inline Pluto logos, favicons, editor bundles and patch | [Pluto.jl 1.1.0](https://github.com/JuliaPluto/Pluto.jl/tree/v1.1.0) | MIT |
+| Loopback adaptation | [MbedTLS.jl 1.2.0](https://github.com/JuliaLang/MbedTLS.jl/tree/v1.2.0) | MIT |
+| Registry archive adaptation | [RegistryInstances.jl 0.1.0](https://github.com/JuliaRegistries/RegistryInstances.jl/tree/v0.1.0) | MIT |
+| Local plotting imports | [PlutoPlotly.jl 0.6.6](https://github.com/JuliaPluto/PlutoPlotly.jl/tree/v0.6.6) | Unlicense |
+| Julia code in the server and notebook project recipe | [Julia 1.14.0-beta2 at 9eceee8f8f](https://github.com/pankgeorg/julia/tree/9eceee8f8fdeb61f3dc6cb905e7703e265bc8022) | MIT |
 
-Keep each distribution's `THIRD-PARTY-NOTICES.html` with its files. Open **Notebooks → Licence notices** for the complete assembled notices, including transitive dependencies, bundled fonts, Julia and Julia packages. The mirrored frontend bundles and image are separate from the npm package. Source adaptations in `recipe/patches/` retain the corresponding packages' licences.
+## Distribution files
+
+The [asset inventory](licenses/assets.json) maps each external file to its SHA-256 and primary component. The distribution descriptors also pin the three local shell files and the assembled notice page. The npm package carries the notices and inventory. The mirror supplies the editor, plotting modules and Julia image.
+
+- [Editor notices](licenses/editor.txt) cover Pluto’s offline editor dependencies, including CodeMirror, MathJax, Firebase, Ionicons, BinderHub artwork, JuliaMono, Vollkorn, Alegreya Sans, Lato and Roboto Mono. The font entries include the copyright and licence data embedded in each font file. The editor uses local fonts and a modified output renderer. The bundled vmsg 0.4.0 JavaScript is under CC0. The optional encoder binary is excluded. Audio recording is unavailable.
+- [Plotting notices](licenses/plots.txt) cover Plotly.js 2.34.0, the guest artifacts, Lodash and the associated dependency notices. Module references identify specific webpack modules. The supplementary production dependency list includes packages that may be absent from the bundle. Where the source identifies only a project and licence, the notice credits that project’s authors collectively.
+- Open **Notebooks → Licence notices** for the distribution’s `THIRD-PARTY-NOTICES.html`. Preserve this file with both images, including its runtime, Julia package and graphics notices.
+
+The site generator includes the installed [Julia browser kit](https://github.com/JuliaWASM/ts) licence and notice as `KIT-LICENSE.md` and `KIT-NOTICE.md`. The 0.2.0 kit uses the [WASI host at 96ed334](https://github.com/pankgeorg/julia-wasi-host/tree/96ed33484389f603e2a3dc02f9bd06860627a6d0). Keep `host/LICENSE.md` and `host/HOST.json` in the generated site.

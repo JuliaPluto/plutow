@@ -1,6 +1,6 @@
 # Host a Pluto notebook
 
-For a checkout use the [Welcome setup](../README.md#open-welcome). Once the package and matching dependencies are published, use Node 24 in an empty project with a mirror serving the notebook pins.
+For a checkout use the [Welcome setup](../README.md#open-welcome). Once the package and both 0.2.0 dependencies are published, use Node 24 in an empty project with a mirror serving the notebook pins.
 
 ```sh
 npm install @plutojl/pluto
@@ -17,7 +17,7 @@ HTML
 python3 -m http.server 8000 --bind 127.0.0.1 --directory public
 ```
 
-The `pluto-site` command (for example `npx pluto-site lab` after installation) creates a new directory, copies the Julia browser kit and Pluto loader, then installs the notebook catalogue as `src/catalogue.mjs`. Supply your own `index.html` or copy [Welcome](../examples/welcome.html) or [Plant growth](../examples/plants.html) under that name.
+The `pluto-site` command (for example `npx pluto-site lab` after installation) creates a new directory, copies the Julia browser kit and Pluto loader, then installs the notebook catalogue as `src/catalogue.mjs`. Keep `LICENSE.md`, `NOTICE.md`, `KIT-LICENSE.md`, `KIT-NOTICE.md`, `licenses/` and `host/` in the site. Supply your own `index.html` or copy [Welcome](../examples/welcome.html) or [Plant growth](../examples/plants.html) under that name.
 
 Serve the directory URL with JavaScript MIME types for `.js` and `.mjs`. Keep the kit, both workers and page on the same origin. Use one Pluto tag per page. For two independent entry pages, generate separate directories and put one example at each directory URL. [Security](security.md) · [Offline setup](offline.md)
 

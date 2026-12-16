@@ -11,5 +11,10 @@ const root = new URL('../', import.meta.url);
 await mkdir(out);
 await cp(kit, out, { recursive: true });
 await cp(new URL('browser/', root), out, { recursive: true });
+for (const file of ['LICENSE.md', 'NOTICE.md']) {
+  await cp(new URL(file, root), join(out, file));
+  await cp(join(kit, '..', file), join(out, 'KIT-' + file));
+}
+await cp(new URL('licenses/', root), join(out, 'licenses'), { recursive: true });
 const catalogue = await readFile(new URL('distributions/catalogue.json', root), 'utf8');
 await writeFile(join(out, 'src/catalogue.mjs'), 'export const catalogue = ' + catalogue.trim() + ';\n');

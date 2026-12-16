@@ -21,6 +21,10 @@ jobs:
       - run: node --check browser/pluto.js
       - run: node tools/check.mjs
       - run: npm pack --ignore-scripts
+      - run: |
+          for file in LICENSE.md NOTICE.md licenses/*; do
+            tar -xOf plutojl-pluto-*.tgz "package/$file" | cmp "$file" -
+          done
       - run: python3 tools/privacy-check.py *.tgz
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:

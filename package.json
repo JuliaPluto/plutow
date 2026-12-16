@@ -7,7 +7,7 @@
   "publishConfig": { "access": "public" },
   "repository": "github:JuliaPluto/plutow",
   "bin": { "pluto-site": "./tools/site.mjs" },
-  "files": ["browser/", "tools/site.mjs", "distributions/catalogue.json", "NOTICE.md"],
+  "files": ["browser/", "tools/site.mjs", "distributions/catalogue.json", "NOTICE.md", "licenses/"],
   "engines": { "node": ">=24" },
   "scripts": { "test": "node tools/check.mjs", "test:browser": "node tools/browser.mjs" },
   "dependencies": {

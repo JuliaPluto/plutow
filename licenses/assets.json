@@ -1,0 +1,750 @@
+{
+  "pluto/JuliaMono-Bold.5ff724c6.woff2": {
+    "component": "JuliaMono 0.062",
+    "sha256": "111b1df1a98d935626154b5d0f3710a3b9b6021c096500285a4caa58de4bea1d",
+    "font": "JuliaMono",
+    "version": "Version 0.062; ttfautohint (v1.8.4)",
+    "license": "OFL-1.1",
+    "copyright": "Copyright 2020 - 2026 The JuliaMono Project Authors (https://github.com/cormullion/juliamono)"
+  },
+  "pluto/JuliaMono-BoldLatin.155521e9.woff2": {
+    "component": "JuliaMono 0.062",
+    "sha256": "82ec2308af1289dedd13d09a0986c55e4310e470ed17c839b47fc489f4a7b0c3",
+    "font": "JuliaMono Latin",
+    "version": "Version 0.062; ttfautohint (v1.8.4)",
+    "license": "OFL-1.1",
+    "copyright": "Copyright 2020 - 2026 The JuliaMono Project Authors (https://github.com/cormullion/juliamono)"
+  },
+  "pluto/JuliaMono-Regular.fba61568.woff2": {
+    "component": "JuliaMono 0.062",
+    "sha256": "671538b303ce86d402f5863c0f7c1fad061747ef93008d336728fe816cc33a4f",
+    "font": "JuliaMono",
+    "version": "Version 0.062; ttfautohint (v1.8.4)",
+    "license": "OFL-1.1",
+    "copyright": "Copyright 2020 - 2026 The JuliaMono Project Authors (https://github.com/cormullion/juliamono)"
+  },
+  "pluto/JuliaMono-RegularItalic.941252a6.woff2": {
+    "component": "JuliaMono 0.062",
+    "sha256": "c02228f0ac1f53bab958db6f2e5ac4258f1cb62763abce08e0f941b4865ccfd8",
+    "font": "JuliaMono",
+    "version": "Version 0.062; ttfautohint (v1.8.4)",
+    "license": "OFL-1.1",
+    "copyright": "Copyright 2020 - 2024 The JuliaMono Project Authors (https://github.com/cormullion/juliamono)"
+  },
+  "pluto/JuliaMono-RegularLatin.1984010c.woff2": {
+    "component": "JuliaMono 0.062",
+    "sha256": "7f480b6f2b465ae07838ea01123d5fd002fe77c9c81565a08bd5e0ec5619b9fd",
+    "font": "JuliaMono Latin",
+    "version": "Version 0.062; ttfautohint (v1.8.4)",
+    "license": "OFL-1.1",
+    "copyright": "Copyright 2020 - 2026 The JuliaMono Project Authors (https://github.com/cormullion/juliamono)"
+  },
+  "pluto/editor.2f9fc277.js": {
+    "component": "Pluto.jl 1.1.0",
+    "sha256": "ea5783dad2bba8804b1e47bf808dfd7ac1c985327de7522b54a95cf1b2b69c5b"
+  },
+  "pluto/editor.2ffc851a.css": {
+    "component": "Pluto.jl 1.1.0",
+    "sha256": "322e164bfa38412c23364744b6580a2dc6434dd802605e622d4143288e6b09f4"
+  },
+  "pluto/editor.4f8eca62.output-2abee562.js": {
+    "component": "Pluto.jl 1.1.0",
+    "sha256": "2abee5624acff2004bf5c93ed25695573ba1d156586fb478a49975333376f3d1"
+  },
+  "pluto/editor.7a04a462.js": {
+    "component": "Pluto.jl 1.1.0",
+    "sha256": "42bbc28fa089fd51081a2a8f3abf685bcd6fa6e7c76edc9e838b18c737a06b65"
+  },
+  "pluto/editor.ae6e0116.js": {
+    "component": "Pluto.jl 1.1.0",
+    "sha256": "d3caf9bd19784cfee1302c04686c3f6b273161e86d6a2dc7cde3adf1883018c0"
+  },
+  "pluto/favicon-16x16.fe7feca6.png": {
+    "component": "Pluto.jl 1.1.0",
+    "sha256": "52b7e4f7a32075f85e4d7ded8db8419bbb4543b20847860271c1a5e346ba087a"
+  },
+  "pluto/favicon-32x32.4cb27571.png": {
+    "component": "Pluto.jl 1.1.0",
+    "sha256": "50aef256865aaaa7e1862f7f985932431f699e574c594aeda2fab7df0f08385a"
+  },
+  "pluto/favicon-96x96.d3e6b4f5.png": {
+    "component": "Pluto.jl 1.1.0",
+    "sha256": "4975f355c58075ad6044f4a488e08c3c7ea45ff7d4e2ebdd3f39ccf8675f3289"
+  },
+  "pluto/firebase-app.b603aaa4.js": {
+    "component": "firebase 10.8.0",
+    "sha256": "51754d2b43db3c4c240456cda1c71efced0224204ec95b15cfd3bf895ef567bc"
+  },
+  "pluto/firebase-firestore.7f842f36.js": {
+    "component": "firebase 10.8.0",
+    "sha256": "a301d49080cfb541be8bd4586c6070ac45fed9de6973541bc1ce4d824facf47a"
+  },
+  "pluto/font-05268f9f8d0b6dd9.woff2": {
+    "component": "@fontsource/alegreya-sans 5.0.12",
+    "sha256": "05268f9f8d0b6dd97198ff20002e63bd083ec78831a57cfdb82f9f8aaeb613a8",
+    "font": "Alegreya Sans Medium",
+    "version": "Version 2.004; ttfautohint (v1.6)",
+    "license": "OFL-1.1",
+    "copyright": "Copyright 2013 The Alegreya Sans Project Authors (https://github.com/huertatipografica/Alegreya-Sans)"
+  },
+  "pluto/font-0990a822ffa63ac2.woff2": {
+    "component": "@fontsource/alegreya-sans 5.0.12",
+    "sha256": "0990a822ffa63ac2b16b225d6ab5ee2ebb690660b671f3c0b6166e6323b0b415",
+    "font": "Alegreya Sans Medium",
+    "version": "Version 2.004; ttfautohint (v1.6)",
+    "license": "OFL-1.1",
+    "copyright": "Copyright 2013 The Alegreya Sans Project Authors (https://github.com/huertatipografica/Alegreya-Sans)"
+  },
+  "pluto/font-1263a787c5b216db.woff2": {
+    "component": "@fontsource/alegreya-sans 5.0.12",
+    "sha256": "1263a787c5b216dba417c55b789bad0aa1bbf49cfe02cc7feade09e2b6a6957a",
+    "font": "Alegreya Sans",
+    "version": "Version 2.004; ttfautohint (v1.6)",
+    "license": "OFL-1.1",
+    "copyright": "Copyright 2013 The Alegreya Sans Project Authors (https://github.com/huertatipografica/Alegreya-Sans)"
+  },
+  "pluto/font-2912b7df92dc4bc6.woff2": {
+    "component": "@fontsource/alegreya-sans 5.0.12",
+    "sha256": "2912b7df92dc4bc6e0b2bb2e61fef05ea7661a54eb3e477d113fe90d9eddd6e9",
+    "font": "Alegreya Sans",
+    "version": "Version 2.004; ttfautohint (v1.6)",
+    "license": "OFL-1.1",
+    "copyright": "Copyright 2013 The Alegreya Sans Project Authors (https://github.com/huertatipografica/Alegreya-Sans)"
+  },
+  "pluto/font-2e599ffd124c4fc1.woff2": {
+    "component": "@fontsource/alegreya-sans 5.0.12",
+    "sha256": "2e599ffd124c4fc1c3f02b801a1da05696bdcbdddc8983e3f5b0be4f0886d689",
+    "font": "Alegreya Sans",
+    "version": "Version 2.004; ttfautohint (v1.6)",
+    "license": "OFL-1.1",
+    "copyright": "Copyright 2013 The Alegreya Sans Project Authors (https://github.com/huertatipografica/Alegreya-Sans)"
+  },
+  "pluto/font-2faf7a76b1fa0554.woff2": {
+    "component": "Vollkorn 1",
+    "sha256": "2faf7a76b1fa0554268458ec8f6e2081105a55f7ed8a0a792c59c6ffd6e8914e",
+    "font": "Vollkorn",
+    "version": "Version 5.001",
+    "license": "OFL-1.1",
+    "copyright": "Copyright 2018 The Vollkorn Project Authors (https://github.com/FAlthausen/Vollkorn-Typeface)"
+  },
+  "pluto/font-301f3b44b32c7d1c.woff2": {
+    "component": "@fontsource/alegreya-sans 5.0.12",
+    "sha256": "301f3b44b32c7d1c5a3ab46910e16e66011a63798103a835958e2c1a7a86c222",
+    "font": "Alegreya Sans Medium",
+    "version": "Version 2.004; ttfautohint (v1.6)",
+    "license": "OFL-1.1",
+    "copyright": "Copyright 2013 The Alegreya Sans Project Authors (https://github.com/huertatipografica/Alegreya-Sans)"
+  },
+  "pluto/font-358b77e66f715be7.woff2": {
+    "component": "@fontsource/alegreya-sans 5.0.12",
+    "sha256": "358b77e66f715be7f5676feec15e05ec8292a165f99ea95b345cf87adc075ede",
+    "font": "Alegreya Sans",
+    "version": "Version 2.004; ttfautohint (v1.6)",
+    "license": "OFL-1.1",
+    "copyright": "Copyright 2013 The Alegreya Sans Project Authors (https://github.com/huertatipografica/Alegreya-Sans)"
+  },
+  "pluto/font-3709fc5bb9f88d4c.woff2": {
+    "component": "Vollkorn 1",
+    "sha256": "3709fc5bb9f88d4cef009ab3fcbfcb585d570392b48c07f20117b2fda755c02a",
+    "font": "Vollkorn SemiBold",
+    "version": "Version 5.001",
+    "license": "OFL-1.1",
+    "copyright": "Copyright 2018 The Vollkorn Project Authors (https://github.com/FAlthausen/Vollkorn-Typeface)"
+  },
+  "pluto/font-43c8d0980b6555cb.woff2": {
+    "component": "@fontsource/alegreya-sans 5.0.12",
+    "sha256": "43c8d0980b6555cba55a2ef0a42420b0ed7f3b13fe9ca7767e01ba04da15ebc2",
+    "font": "Alegreya Sans",
+    "version": "Version 2.004; ttfautohint (v1.6)",
+    "license": "OFL-1.1",
+    "copyright": "Copyright 2013 The Alegreya Sans Project Authors (https://github.com/huertatipografica/Alegreya-Sans)"
+  },
+  "pluto/font-460e6779052b4324.woff2": {
+    "component": "@fontsource/alegreya-sans 5.0.12",
+    "sha256": "460e6779052b432476d23f7f3c821baf94317d1c920a801240a0a7f1f74541ba",
+    "font": "Alegreya Sans Medium",
+    "version": "Version 2.004; ttfautohint (v1.6)",
+    "license": "OFL-1.1",
+    "copyright": "Copyright 2013 The Alegreya Sans Project Authors (https://github.com/huertatipografica/Alegreya-Sans)"
+  },
+  "pluto/font-470af933ea167e45.woff2": {
+    "component": "@fontsource/alegreya-sans 5.0.12",
+    "sha256": "470af933ea167e451194c987c25ed0df7cd88fb01e9cae1ff8b629396b060f4d",
+    "font": "Alegreya Sans Medium",
+    "version": "Version 2.004; ttfautohint (v1.6)",
+    "license": "OFL-1.1",
+    "copyright": "Copyright 2013 The Alegreya Sans Project Authors (https://github.com/huertatipografica/Alegreya-Sans)"
+  },
+  "pluto/font-4773d96a1a70601e.woff2": {
+    "component": "@fontsource/alegreya-sans 5.0.12",
+    "sha256": "4773d96a1a70601e303b55299217b1c27cc706ed75d1ea7d9f588ad6d062a179",
+    "font": "Alegreya Sans Medium",
+    "version": "Version 2.004; ttfautohint (v1.6)",
+    "license": "OFL-1.1",
+    "copyright": "Copyright 2013 The Alegreya Sans Project Authors (https://github.com/huertatipografica/Alegreya-Sans)"
+  },
+  "pluto/font-497bf514221401de.woff2": {
+    "component": "@fontsource/alegreya-sans 5.0.12",
+    "sha256": "497bf514221401de2dba68d4518f6f30280d94a45a81080d75c5653797dafaeb",
+    "font": "Alegreya Sans",
+    "version": "Version 2.004; ttfautohint (v1.6)",
+    "license": "OFL-1.1",
+    "copyright": "Copyright 2013 The Alegreya Sans Project Authors (https://github.com/huertatipografica/Alegreya-Sans)"
+  },
+  "pluto/font-4d7e47531d988245.woff2": {
+    "component": "@fontsource/alegreya-sans 5.0.12",
+    "sha256": "4d7e47531d9882457ffda222a3d379b249e8e7136fce6262cabb7201525f66b3",
+    "font": "Alegreya Sans",
+    "version": "Version 2.004; ttfautohint (v1.6)",
+    "license": "OFL-1.1",
+    "copyright": "Copyright 2013 The Alegreya Sans Project Authors (https://github.com/huertatipografica/Alegreya-Sans)"
+  },
+  "pluto/font-4f5f5753b256b6a6.woff2": {
+    "component": "@fontsource/alegreya-sans 5.0.12",
+    "sha256": "4f5f5753b256b6a658feb319ed40301d77fd3746ccd5182897fe9ab2eb7a160f",
+    "font": "Alegreya Sans",
+    "version": "Version 2.004; ttfautohint (v1.6)",
+    "license": "OFL-1.1",
+    "copyright": "Copyright 2013 The Alegreya Sans Project Authors (https://github.com/huertatipografica/Alegreya-Sans)"
+  },
+  "pluto/font-5a76f1569b155516.woff2": {
+    "component": "@fontsource/alegreya-sans 5.0.12",
+    "sha256": "5a76f1569b15551616c21f21aa26c340869885b57d683b39d168b2131647a281",
+    "font": "Alegreya Sans",
+    "version": "Version 2.004; ttfautohint (v1.6)",
+    "license": "OFL-1.1",
+    "copyright": "Copyright 2013 The Alegreya Sans Project Authors (https://github.com/huertatipografica/Alegreya-Sans)"
+  },
+  "pluto/font-5cc055b20e581cfc.woff2": {
+    "component": "@fontsource/alegreya-sans 5.0.12",
+    "sha256": "5cc055b20e581cfc36021cdaa328e49ad86fab69ecfe7866b76b81426d6c3eee",
+    "font": "Alegreya Sans Medium",
+    "version": "Version 2.004; ttfautohint (v1.6)",
+    "license": "OFL-1.1",
+    "copyright": "Copyright 2013 The Alegreya Sans Project Authors (https://github.com/huertatipografica/Alegreya-Sans)"
+  },
+  "pluto/font-5f433e2d4ae30290.woff2": {
+    "component": "@fontsource/alegreya-sans 5.0.12",
+    "sha256": "5f433e2d4ae302902c78834c378b8a8eec7ed87c07b3c2df2d1ac8944bc457da",
+    "font": "Alegreya Sans",
+    "version": "Version 2.004; ttfautohint (v1.6)",
+    "license": "OFL-1.1",
+    "copyright": "Copyright 2013 The Alegreya Sans Project Authors (https://github.com/huertatipografica/Alegreya-Sans)"
+  },
+  "pluto/font-61e5aaa5c6bf4c3e.woff2": {
+    "component": "Vollkorn 1",
+    "sha256": "61e5aaa5c6bf4c3ea3c551800a8c03cdce135992fefb7ad50a4b4ed812c2aca9",
+    "font": "Vollkorn SemiBold",
+    "version": "Version 5.001",
+    "license": "OFL-1.1",
+    "copyright": "Copyright 2018 The Vollkorn Project Authors (https://github.com/FAlthausen/Vollkorn-Typeface)"
+  },
+  "pluto/font-661704da320440b4.woff2": {
+    "component": "@fontsource/alegreya-sans 5.0.12",
+    "sha256": "661704da320440b44cdb6d1337959fdfa7198dbf894dc7de0e60c90333381c1e",
+    "font": "Alegreya Sans",
+    "version": "Version 2.004; ttfautohint (v1.6)",
+    "license": "OFL-1.1",
+    "copyright": "Copyright 2013 The Alegreya Sans Project Authors (https://github.com/huertatipografica/Alegreya-Sans)"
+  },
+  "pluto/font-66c50b1bbe0b7e4f.woff2": {
+    "component": "@fontsource/alegreya-sans 5.0.12",
+    "sha256": "66c50b1bbe0b7e4f8701b64e76e074449d20c932cc1b06ebff83838029929ef1",
+    "font": "Alegreya Sans",
+    "version": "Version 2.004; ttfautohint (v1.6)",
+    "license": "OFL-1.1",
+    "copyright": "Copyright 2013 The Alegreya Sans Project Authors (https://github.com/huertatipografica/Alegreya-Sans)"
+  },
+  "pluto/font-70a3ac766c089f65.woff2": {
+    "component": "@fontsource/alegreya-sans 5.0.12",
+    "sha256": "70a3ac766c089f658b6ec03da1181798b2d061dedd22ec1a9f1f22ddda7d3f88",
+    "font": "Alegreya Sans Medium",
+    "version": "Version 2.004; ttfautohint (v1.6)",
+    "license": "OFL-1.1",
+    "copyright": "Copyright 2013 The Alegreya Sans Project Authors (https://github.com/huertatipografica/Alegreya-Sans)"
+  },
+  "pluto/font-839b1145547ce6dc.woff2": {
+    "component": "@fontsource/alegreya-sans 5.0.12",
+    "sha256": "839b1145547ce6dcba32c1aeb4f578ed46847751fe8f5c7d2e427be44b9e03c2",
+    "font": "Alegreya Sans",
+    "version": "Version 2.004; ttfautohint (v1.6)",
+    "license": "OFL-1.1",
+    "copyright": "Copyright 2013 The Alegreya Sans Project Authors (https://github.com/huertatipografica/Alegreya-Sans)"
+  },
+  "pluto/font-8d43c3213d59f6c9.woff2": {
+    "component": "@fontsource/alegreya-sans 5.0.12",
+    "sha256": "8d43c3213d59f6c993057e7897c6b4942df6886186d120b8fc41afea903143a9",
+    "font": "Alegreya Sans",
+    "version": "Version 2.004; ttfautohint (v1.6)",
+    "license": "OFL-1.1",
+    "copyright": "Copyright 2013 The Alegreya Sans Project Authors (https://github.com/huertatipografica/Alegreya-Sans)"
+  },
+  "pluto/font-92786fcc9e39c52b.woff2": {
+    "component": "@fontsource/alegreya-sans 5.0.12",
+    "sha256": "92786fcc9e39c52b4b445fa2db890007fc6d651124e465f6028c418da0cb8f52",
+    "font": "Alegreya Sans",
+    "version": "Version 2.004; ttfautohint (v1.6)",
+    "license": "OFL-1.1",
+    "copyright": "Copyright 2013 The Alegreya Sans Project Authors (https://github.com/huertatipografica/Alegreya-Sans)"
+  },
+  "pluto/font-9ea9fb24020936f8.woff2": {
+    "component": "Vollkorn 1",
+    "sha256": "9ea9fb24020936f86f7398ad8f42d65564de7fad9a207e6253ec235e48f9d771",
+    "font": "Vollkorn Black",
+    "version": "Version 5.001",
+    "license": "OFL-1.1",
+    "copyright": "Copyright 2018 The Vollkorn Project Authors (https://github.com/FAlthausen/Vollkorn-Typeface)"
+  },
+  "pluto/font-a95adb880d356a41.woff2": {
+    "component": "@fontsource/alegreya-sans 5.0.12",
+    "sha256": "a95adb880d356a41aa65706cc310603ccf15e5e136de0edf73ecaac496c4687c",
+    "font": "Alegreya Sans",
+    "version": "Version 2.004; ttfautohint (v1.6)",
+    "license": "OFL-1.1",
+    "copyright": "Copyright 2013 The Alegreya Sans Project Authors (https://github.com/huertatipografica/Alegreya-Sans)"
+  },
+  "pluto/font-bd54b8f0a78cf7e8.woff2": {
+    "component": "@fontsource/alegreya-sans 5.0.12",
+    "sha256": "bd54b8f0a78cf7e837efdbcb03b04869cbd997c4e7e604068ac52265528d712d",
+    "font": "Alegreya Sans Medium",
+    "version": "Version 2.004; ttfautohint (v1.6)",
+    "license": "OFL-1.1",
+    "copyright": "Copyright 2013 The Alegreya Sans Project Authors (https://github.com/huertatipografica/Alegreya-Sans)"
+  },
+  "pluto/font-bf2e61cad60e112e.woff2": {
+    "component": "@fontsource/alegreya-sans 5.0.12",
+    "sha256": "bf2e61cad60e112e0033ab2a11e12ac640a6bb2d9555b19faff3b630ef16b3fe",
+    "font": "Alegreya Sans",
+    "version": "Version 2.004; ttfautohint (v1.6)",
+    "license": "OFL-1.1",
+    "copyright": "Copyright 2013 The Alegreya Sans Project Authors (https://github.com/huertatipografica/Alegreya-Sans)"
+  },
+  "pluto/font-c5979a482a93b50e.woff2": {
+    "component": "@fontsource/alegreya-sans 5.0.12",
+    "sha256": "c5979a482a93b50e4cd01504651d2713caf27d02e9d818b8288176714bd69976",
+    "font": "Alegreya Sans Medium",
+    "version": "Version 2.004; ttfautohint (v1.6)",
+    "license": "OFL-1.1",
+    "copyright": "Copyright 2013 The Alegreya Sans Project Authors (https://github.com/huertatipografica/Alegreya-Sans)"
+  },
+  "pluto/font-c787f829dac62843.woff2": {
+    "component": "Vollkorn 1",
+    "sha256": "c787f829dac6284375f36fbb31130232c617febb69625922b9c0faf50778be1e",
+    "font": "Vollkorn Black",
+    "version": "Version 5.001",
+    "license": "OFL-1.1",
+    "copyright": "Copyright 2018 The Vollkorn Project Authors (https://github.com/FAlthausen/Vollkorn-Typeface)"
+  },
+  "pluto/font-c8af7c7f7a6c37e0.woff2": {
+    "component": "@fontsource/alegreya-sans 5.0.12",
+    "sha256": "c8af7c7f7a6c37e067e250c530788fbf26b4f528e6c7d3504b12b0dadc916190",
+    "font": "Alegreya Sans",
+    "version": "Version 2.004; ttfautohint (v1.6)",
+    "license": "OFL-1.1",
+    "copyright": "Copyright 2013 The Alegreya Sans Project Authors (https://github.com/huertatipografica/Alegreya-Sans)"
+  },
+  "pluto/font-c9b5e6e9af09a50f.woff2": {
+    "component": "@fontsource/alegreya-sans 5.0.12",
+    "sha256": "c9b5e6e9af09a50f072698eacc78c1039836659df69f7068847f63fa8f68d5a3",
+    "font": "Alegreya Sans Medium",
+    "version": "Version 2.004; ttfautohint (v1.6)",
+    "license": "OFL-1.1",
+    "copyright": "Copyright 2013 The Alegreya Sans Project Authors (https://github.com/huertatipografica/Alegreya-Sans)"
+  },
+  "pluto/font-caef0af16d5153e1.woff2": {
+    "component": "@fontsource/alegreya-sans 5.0.12",
+    "sha256": "caef0af16d5153e193d51fbdd7e1db9d3dac1bda3630d7c1466c98ea99c7fcbb",
+    "font": "Alegreya Sans",
+    "version": "Version 2.004; ttfautohint (v1.6)",
+    "license": "OFL-1.1",
+    "copyright": "Copyright 2013 The Alegreya Sans Project Authors (https://github.com/huertatipografica/Alegreya-Sans)"
+  },
+  "pluto/font-cda8c1ece241eee4.woff2": {
+    "component": "@fontsource/alegreya-sans 5.0.12",
+    "sha256": "cda8c1ece241eee485802f493e4c8e19049ffb3590cebdfba5ea4cdea94bc9b2",
+    "font": "Alegreya Sans",
+    "version": "Version 2.004; ttfautohint (v1.6)",
+    "license": "OFL-1.1",
+    "copyright": "Copyright 2013 The Alegreya Sans Project Authors (https://github.com/huertatipografica/Alegreya-Sans)"
+  },
+  "pluto/font-ced7c6e1be661e10.woff2": {
+    "component": "@fontsource/alegreya-sans 5.0.12",
+    "sha256": "ced7c6e1be661e10c355a04f4f4851138acbdc8a3309644284f95ca64d87ef38",
+    "font": "Alegreya Sans",
+    "version": "Version 2.004; ttfautohint (v1.6)",
+    "license": "OFL-1.1",
+    "copyright": "Copyright 2013 The Alegreya Sans Project Authors (https://github.com/huertatipografica/Alegreya-Sans)"
+  },
+  "pluto/font-d094f849383971b7.woff2": {
+    "component": "@fontsource/alegreya-sans 5.0.12",
+    "sha256": "d094f849383971b7168855f43d5f4a2497c27bb7929aa183424c0be66330dfd3",
+    "font": "Alegreya Sans Medium",
+    "version": "Version 2.004; ttfautohint (v1.6)",
+    "license": "OFL-1.1",
+    "copyright": "Copyright 2013 The Alegreya Sans Project Authors (https://github.com/huertatipografica/Alegreya-Sans)"
+  },
+  "pluto/font-d8814745eb392076.woff2": {
+    "component": "@fontsource/alegreya-sans 5.0.12",
+    "sha256": "d8814745eb3920763f8e59ae7e6fd850158bf57c89175f401364f0e278c0e2fb",
+    "font": "Alegreya Sans",
+    "version": "Version 2.004; ttfautohint (v1.6)",
+    "license": "OFL-1.1",
+    "copyright": "Copyright 2013 The Alegreya Sans Project Authors (https://github.com/huertatipografica/Alegreya-Sans)"
+  },
+  "pluto/font-ddaedb9d8d862a11.woff2": {
+    "component": "Vollkorn 1",
+    "sha256": "ddaedb9d8d862a114c7c8205db9c48199cd1d483eb01c8b3365f693ae3fd58e1",
+    "font": "Vollkorn",
+    "version": "Version 5.001",
+    "license": "OFL-1.1",
+    "copyright": "Copyright 2018 The Vollkorn Project Authors (https://github.com/FAlthausen/Vollkorn-Typeface)"
+  },
+  "pluto/font-e47ef21c70a3d03d.woff2": {
+    "component": "@fontsource/alegreya-sans 5.0.12",
+    "sha256": "e47ef21c70a3d03dc1bb7a44a728e7aa0e7c767c2d44a69c7baa52366effd113",
+    "font": "Alegreya Sans",
+    "version": "Version 2.004; ttfautohint (v1.6)",
+    "license": "OFL-1.1",
+    "copyright": "Copyright 2013 The Alegreya Sans Project Authors (https://github.com/huertatipografica/Alegreya-Sans)"
+  },
+  "pluto/font-e58b2f4a62f0ae0a.woff2": {
+    "component": "@fontsource/alegreya-sans 5.0.12",
+    "sha256": "e58b2f4a62f0ae0a350e69105c0e96030b7bbaf753551ad10662ef1221c8ab83",
+    "font": "Alegreya Sans Medium",
+    "version": "Version 2.004; ttfautohint (v1.6)",
+    "license": "OFL-1.1",
+    "copyright": "Copyright 2013 The Alegreya Sans Project Authors (https://github.com/huertatipografica/Alegreya-Sans)"
+  },
+  "pluto/font-e840810161a0468d.woff2": {
+    "component": "@fontsource/alegreya-sans 5.0.12",
+    "sha256": "e840810161a0468de225302c82a9a93b3ed04546245c1f1d64b49b27dea742ee",
+    "font": "Alegreya Sans",
+    "version": "Version 2.004; ttfautohint (v1.6)",
+    "license": "OFL-1.1",
+    "copyright": "Copyright 2013 The Alegreya Sans Project Authors (https://github.com/huertatipografica/Alegreya-Sans)"
+  },
+  "pluto/font-e91e01e3489f9f93.woff2": {
+    "component": "@fontsource/alegreya-sans 5.0.12",
+    "sha256": "e91e01e3489f9f93c3d436726d022bb8d6aeae8f680cffbf2a37887a66aa17a3",
+    "font": "Alegreya Sans",
+    "version": "Version 2.004; ttfautohint (v1.6)",
+    "license": "OFL-1.1",
+    "copyright": "Copyright 2013 The Alegreya Sans Project Authors (https://github.com/huertatipografica/Alegreya-Sans)"
+  },
+  "pluto/font-ebae91e97011b88b.woff2": {
+    "component": "@fontsource/alegreya-sans 5.0.12",
+    "sha256": "ebae91e97011b88be591977a1f5662b4a05f87ee91a39e497a99141176d571cc",
+    "font": "Alegreya Sans",
+    "version": "Version 2.004; ttfautohint (v1.6)",
+    "license": "OFL-1.1",
+    "copyright": "Copyright 2013 The Alegreya Sans Project Authors (https://github.com/huertatipografica/Alegreya-Sans)"
+  },
+  "pluto/font-ec1774032ff50913.woff2": {
+    "component": "@fontsource/alegreya-sans 5.0.12",
+    "sha256": "ec1774032ff509136e9e0fee927d130a69682bfd77e148343e8d63af433af506",
+    "font": "Alegreya Sans Medium",
+    "version": "Version 2.004; ttfautohint (v1.6)",
+    "license": "OFL-1.1",
+    "copyright": "Copyright 2013 The Alegreya Sans Project Authors (https://github.com/huertatipografica/Alegreya-Sans)"
+  },
+  "pluto/font-f523ce71d3c24cdf.woff2": {
+    "component": "@fontsource/alegreya-sans 5.0.12",
+    "sha256": "f523ce71d3c24cdff1224a2096f9f3083fafced7b3415f27506d2322444bac7a",
+    "font": "Alegreya Sans",
+    "version": "Version 2.004; ttfautohint (v1.6)",
+    "license": "OFL-1.1",
+    "copyright": "Copyright 2013 The Alegreya Sans Project Authors (https://github.com/huertatipografica/Alegreya-Sans)"
+  },
+  "pluto/font-fde98fe64b1d4a52.woff2": {
+    "component": "@fontsource/alegreya-sans 5.0.12",
+    "sha256": "fde98fe64b1d4a52e06163ad5b9a54381e1c5d866d8ede3fc40dd9fb8ed02a91",
+    "font": "Alegreya Sans",
+    "version": "Version 2.004; ttfautohint (v1.6)",
+    "license": "OFL-1.1",
+    "copyright": "Copyright 2013 The Alegreya Sans Project Authors (https://github.com/huertatipografica/Alegreya-Sans)"
+  },
+  "pluto/lato-all-400-italic.c29c8c6c.woff": {
+    "component": "@fontsource/lato 4.4.5",
+    "sha256": "26de7cfad40d041e0b438c22fd15487b4ffbe192f3996f526e39d61d6d8adb53",
+    "font": "Lato",
+    "version": "Version 1.104; Western+Polish opensource",
+    "license": "OFL-1.1",
+    "copyright": "Copyright (c) 2010-2011 by tyPoland Lukasz Dziedzic with Reserved Font Name \"Lato\". Licensed under the SIL Open Font License, Version 1.1."
+  },
+  "pluto/lato-all-400-normal.a1a68bdf.woff": {
+    "component": "@fontsource/lato 4.4.5",
+    "sha256": "b687a15f35fec35b1b0c244745d787d325476e1da995d166969d477c0838204a",
+    "font": "Lato",
+    "version": "Version 1.104; Western+Polish opensource",
+    "license": "OFL-1.1",
+    "copyright": "Copyright (c) 2010-2011 by tyPoland Lukasz Dziedzic with Reserved Font Name \"Lato\". Licensed under the SIL Open Font License, Version 1.1."
+  },
+  "pluto/lato-latin-400-italic.6edbc86c.woff2": {
+    "component": "@fontsource/lato 4.4.5",
+    "sha256": "ccb5febf8ac335a1b768a7a2087fa4362cb3a0a9392e2e451df9d9825e88e5db",
+    "font": "Lato",
+    "version": "Version 1.104; Western+Polish opensource",
+    "license": "OFL-1.1",
+    "copyright": "Copyright (c) 2010-2011 by tyPoland Lukasz Dziedzic with Reserved Font Name \"Lato\". Licensed under the SIL Open Font License, Version 1.1."
+  },
+  "pluto/lato-latin-400-normal.77db3602.woff2": {
+    "component": "@fontsource/lato 4.4.5",
+    "sha256": "c3c0d3f472358aac78455515c4800771426770c22698e2486d39fdb5505634e1",
+    "font": "Lato",
+    "version": "Version 1.104; Western+Polish opensource",
+    "license": "OFL-1.1",
+    "copyright": "Copyright (c) 2010-2011 by tyPoland Lukasz Dziedzic with Reserved Font Name \"Lato\". Licensed under the SIL Open Font License, Version 1.1."
+  },
+  "pluto/lato-latin-ext-400-italic.336aaf51.woff2": {
+    "component": "@fontsource/lato 4.4.5",
+    "sha256": "a7f21ce7987c2abf2d61e2546cd86b7ba7ffb08e5238a1f92994d217fc20e19a",
+    "font": "Lato",
+    "version": "Version 1.104; Western+Polish opensource",
+    "license": "OFL-1.1",
+    "copyright": "Copyright (c) 2010-2011 by tyPoland Lukasz Dziedzic with Reserved Font Name \"Lato\". Licensed under the SIL Open Font License, Version 1.1."
+  },
+  "pluto/lato-latin-ext-400-normal.e1ce8ad3.woff2": {
+    "component": "@fontsource/lato 4.4.5",
+    "sha256": "2b7ad361cce9dbab34c8fd714b379707d7aa40199bf90b90f9f19c7c1db5171b",
+    "font": "Lato",
+    "version": "Version 1.104; Western+Polish opensource",
+    "license": "OFL-1.1",
+    "copyright": "Copyright (c) 2010-2011 by tyPoland Lukasz Dziedzic with Reserved Font Name \"Lato\". Licensed under the SIL Open Font License, Version 1.1."
+  },
+  "pluto/roboto-mono-all-400-italic.31a14f53.woff": {
+    "component": "@fontsource/roboto-mono 4.4.5",
+    "sha256": "eedbf15218088fc7e4e71476e1bebf3a374d880eff51a733ff8f6a4c52576d42",
+    "font": "Roboto Mono",
+    "version": "Version 3.000",
+    "license": "Apache-2.0",
+    "copyright": "Copyright 2015 The Roboto Mono Project Authors (https://github.com/googlefonts/robotomono)"
+  },
+  "pluto/roboto-mono-all-400-normal.364ec368.woff": {
+    "component": "@fontsource/roboto-mono 4.4.5",
+    "sha256": "0bdd8d4009a28ef64ef1c3993c267e4f39e3ce33805aa394a60b73fef9fd2712",
+    "font": "Roboto Mono",
+    "version": "Version 3.000",
+    "license": "Apache-2.0",
+    "copyright": "Copyright 2015 The Roboto Mono Project Authors (https://github.com/googlefonts/robotomono)"
+  },
+  "pluto/roboto-mono-all-500-normal.cc559149.woff": {
+    "component": "@fontsource/roboto-mono 4.4.5",
+    "sha256": "056161bce0a7bb41778ea257548decd4ed64ca042dabe9e9e40784ff46b63179",
+    "font": "Roboto Mono Medium",
+    "version": "Version 3.000",
+    "license": "Apache-2.0",
+    "copyright": "Copyright 2015 The Roboto Mono Project Authors (https://github.com/googlefonts/robotomono)"
+  },
+  "pluto/roboto-mono-all-700-normal.393c796d.woff": {
+    "component": "@fontsource/roboto-mono 4.4.5",
+    "sha256": "6d17bfca65cb9f6e869f62d5264b11be8e05ff290b51a75c959f51c18d502bd5",
+    "font": "Roboto Mono",
+    "version": "Version 3.000",
+    "license": "Apache-2.0",
+    "copyright": "Copyright 2015 The Roboto Mono Project Authors (https://github.com/googlefonts/robotomono)"
+  },
+  "pluto/roboto-mono-cyrillic-400-italic.e399ed93.woff2": {
+    "component": "@fontsource/roboto-mono 4.4.5",
+    "sha256": "f2fdc6fc818ac6f75af4f93847df5901455e809b8cca9c5ebca16ff32599c0b5",
+    "font": "Roboto Mono",
+    "version": "Version 3.000",
+    "license": "Apache-2.0",
+    "copyright": "Copyright 2015 The Roboto Mono Project Authors (https://github.com/googlefonts/robotomono)"
+  },
+  "pluto/roboto-mono-cyrillic-400-normal.638e826e.woff2": {
+    "component": "@fontsource/roboto-mono 4.4.5",
+    "sha256": "59a507224ed27d83c47ae2335f39be82aabadf8c93ba3db16e6e325ddbbbb300",
+    "font": "Roboto Mono",
+    "version": "Version 3.000",
+    "license": "Apache-2.0",
+    "copyright": "Copyright 2015 The Roboto Mono Project Authors (https://github.com/googlefonts/robotomono)"
+  },
+  "pluto/roboto-mono-cyrillic-500-normal.8ed3add8.woff2": {
+    "component": "@fontsource/roboto-mono 4.4.5",
+    "sha256": "aab7eb916974df30ded5dd40573250e00f907ae950a9c670d15e10ae3c0ac2b0",
+    "font": "Roboto Mono Medium",
+    "version": "Version 3.000",
+    "license": "Apache-2.0",
+    "copyright": "Copyright 2015 The Roboto Mono Project Authors (https://github.com/googlefonts/robotomono)"
+  },
+  "pluto/roboto-mono-cyrillic-700-normal.5e6410cf.woff2": {
+    "component": "@fontsource/roboto-mono 4.4.5",
+    "sha256": "58838627b7398d89fca96938e8e7b623ecb03c7c85f8337949da0be2a0d51b3d",
+    "font": "Roboto Mono",
+    "version": "Version 3.000",
+    "license": "Apache-2.0",
+    "copyright": "Copyright 2015 The Roboto Mono Project Authors (https://github.com/googlefonts/robotomono)"
+  },
+  "pluto/roboto-mono-cyrillic-ext-400-italic.db052448.woff2": {
+    "component": "@fontsource/roboto-mono 4.4.5",
+    "sha256": "7b1cd475af25cda2782c89c5677d3583d088b29066427be2a74c788fa3f75ae6",
+    "font": "Roboto Mono",
+    "version": "Version 3.000",
+    "license": "Apache-2.0",
+    "copyright": "Copyright 2015 The Roboto Mono Project Authors (https://github.com/googlefonts/robotomono)"
+  },
+  "pluto/roboto-mono-cyrillic-ext-400-normal.dcb520ee.woff2": {
+    "component": "@fontsource/roboto-mono 4.4.5",
+    "sha256": "89d35836c08b7051968c82d1eec6516004a0341784b3e0922915d6270a10448b",
+    "font": "Roboto Mono",
+    "version": "Version 3.000",
+    "license": "Apache-2.0",
+    "copyright": "Copyright 2015 The Roboto Mono Project Authors (https://github.com/googlefonts/robotomono)"
+  },
+  "pluto/roboto-mono-cyrillic-ext-500-normal.d362a132.woff2": {
+    "component": "@fontsource/roboto-mono 4.4.5",
+    "sha256": "13481e8f0d262f0022a4e60286dea7e1d63a382bd418d11efc23def94d03f051",
+    "font": "Roboto Mono Medium",
+    "version": "Version 3.000",
+    "license": "Apache-2.0",
+    "copyright": "Copyright 2015 The Roboto Mono Project Authors (https://github.com/googlefonts/robotomono)"
+  },
+  "pluto/roboto-mono-cyrillic-ext-700-normal.5c7aabac.woff2": {
+    "component": "@fontsource/roboto-mono 4.4.5",
+    "sha256": "630cae7ede6f8b7fd7a6f413502fdee241e95b821e615a3c6d8702ba6af9d0d2",
+    "font": "Roboto Mono",
+    "version": "Version 3.000",
+    "license": "Apache-2.0",
+    "copyright": "Copyright 2015 The Roboto Mono Project Authors (https://github.com/googlefonts/robotomono)"
+  },
+  "pluto/roboto-mono-greek-400-italic.6f7e0b2f.woff2": {
+    "component": "@fontsource/roboto-mono 4.4.5",
+    "sha256": "44c66b429647f14eef241131e729c95261134097924723442f4e2e19a6c99555",
+    "font": "Roboto Mono",
+    "version": "Version 3.000",
+    "license": "Apache-2.0",
+    "copyright": "Copyright 2015 The Roboto Mono Project Authors (https://github.com/googlefonts/robotomono)"
+  },
+  "pluto/roboto-mono-greek-400-normal.dd843e41.woff2": {
+    "component": "@fontsource/roboto-mono 4.4.5",
+    "sha256": "217a3b3a15ddcb4030dc9a536f99ae87acc35c77523f7d9079905990c16cce9e",
+    "font": "Roboto Mono",
+    "version": "Version 3.000",
+    "license": "Apache-2.0",
+    "copyright": "Copyright 2015 The Roboto Mono Project Authors (https://github.com/googlefonts/robotomono)"
+  },
+  "pluto/roboto-mono-greek-500-normal.dd57b097.woff2": {
+    "component": "@fontsource/roboto-mono 4.4.5",
+    "sha256": "86bc18e65fc0a563c9e4b0e2e2c9e9c1d15043b8385f0da6965d87dc300afd86",
+    "font": "Roboto Mono Medium",
+    "version": "Version 3.000",
+    "license": "Apache-2.0",
+    "copyright": "Copyright 2015 The Roboto Mono Project Authors (https://github.com/googlefonts/robotomono)"
+  },
+  "pluto/roboto-mono-greek-700-normal.b101f80c.woff2": {
+    "component": "@fontsource/roboto-mono 4.4.5",
+    "sha256": "3656e0d9b7aa2c22c7dea0a86bd8f75ae31dfbdaf0c6cc78aae2949727671f48",
+    "font": "Roboto Mono",
+    "version": "Version 3.000",
+    "license": "Apache-2.0",
+    "copyright": "Copyright 2015 The Roboto Mono Project Authors (https://github.com/googlefonts/robotomono)"
+  },
+  "pluto/roboto-mono-latin-400-italic.ef82d48f.woff2": {
+    "component": "@fontsource/roboto-mono 4.4.5",
+    "sha256": "68b1c71dd7f4a26ee9e3184b593d688aa47750912b5e2ecb7379da7485b8800d",
+    "font": "Roboto Mono",
+    "version": "Version 3.000",
+    "license": "Apache-2.0",
+    "copyright": "Copyright 2015 The Roboto Mono Project Authors (https://github.com/googlefonts/robotomono)"
+  },
+  "pluto/roboto-mono-latin-400-normal.cf1eee5f.woff2": {
+    "component": "@fontsource/roboto-mono 4.4.5",
+    "sha256": "e1fd013ac18aebac28e366bf82aace3b2fb6900fecc4793303ed93aeadd31910",
+    "font": "Roboto Mono",
+    "version": "Version 3.000",
+    "license": "Apache-2.0",
+    "copyright": "Copyright 2015 The Roboto Mono Project Authors (https://github.com/googlefonts/robotomono)"
+  },
+  "pluto/roboto-mono-latin-500-normal.98ad1d4e.woff2": {
+    "component": "@fontsource/roboto-mono 4.4.5",
+    "sha256": "34e45e19c86321affecb63210e78cc2b706041dc27ba7074050767805433b5ff",
+    "font": "Roboto Mono Medium",
+    "version": "Version 3.000",
+    "license": "Apache-2.0",
+    "copyright": "Copyright 2015 The Roboto Mono Project Authors (https://github.com/googlefonts/robotomono)"
+  },
+  "pluto/roboto-mono-latin-700-normal.447ac127.woff2": {
+    "component": "@fontsource/roboto-mono 4.4.5",
+    "sha256": "44a992792c34e226d5ecff616df4edcafaa833ba9b4e1fa9f0726a49778fa0f6",
+    "font": "Roboto Mono",
+    "version": "Version 3.000",
+    "license": "Apache-2.0",
+    "copyright": "Copyright 2015 The Roboto Mono Project Authors (https://github.com/googlefonts/robotomono)"
+  },
+  "pluto/roboto-mono-latin-ext-400-italic.aaa9a959.woff2": {
+    "component": "@fontsource/roboto-mono 4.4.5",
+    "sha256": "864488cf483b7348338cca66266aca225f168701a2899aa53bf9591da7261747",
+    "font": "Roboto Mono",
+    "version": "Version 3.000",
+    "license": "Apache-2.0",
+    "copyright": "Copyright 2015 The Roboto Mono Project Authors (https://github.com/googlefonts/robotomono)"
+  },
+  "pluto/roboto-mono-latin-ext-400-normal.d9409874.woff2": {
+    "component": "@fontsource/roboto-mono 4.4.5",
+    "sha256": "f80216c74a43f0137f371a0c6454adb2e5badedac9945f9fe62a1013f97ce65d",
+    "font": "Roboto Mono",
+    "version": "Version 3.000",
+    "license": "Apache-2.0",
+    "copyright": "Copyright 2015 The Roboto Mono Project Authors (https://github.com/googlefonts/robotomono)"
+  },
+  "pluto/roboto-mono-latin-ext-500-normal.415f7d14.woff2": {
+    "component": "@fontsource/roboto-mono 4.4.5",
+    "sha256": "10ef1c9b66fb8575f7bf76351f206a5e244a21ba4a6c6416b814f233b483bd5a",
+    "font": "Roboto Mono Medium",
+    "version": "Version 3.000",
+    "license": "Apache-2.0",
+    "copyright": "Copyright 2015 The Roboto Mono Project Authors (https://github.com/googlefonts/robotomono)"
+  },
+  "pluto/roboto-mono-latin-ext-700-normal.c497b002.woff2": {
+    "component": "@fontsource/roboto-mono 4.4.5",
+    "sha256": "c0c51686a150174228e71c34fa5d369d701297e34272c387aea75fc48982624f",
+    "font": "Roboto Mono",
+    "version": "Version 3.000",
+    "license": "Apache-2.0",
+    "copyright": "Copyright 2015 The Roboto Mono Project Authors (https://github.com/googlefonts/robotomono)"
+  },
+  "pluto/roboto-mono-vietnamese-400-italic.d8e0a32a.woff2": {
+    "component": "@fontsource/roboto-mono 4.4.5",
+    "sha256": "b480ccc38453d9e6cb1f68a2c2437d0db9fa6d4a7e64038b1b7ef363461c5a10",
+    "font": "Roboto Mono",
+    "version": "Version 3.000",
+    "license": "Apache-2.0",
+    "copyright": "Copyright 2015 The Roboto Mono Project Authors (https://github.com/googlefonts/robotomono)"
+  },
+  "pluto/roboto-mono-vietnamese-400-normal.306e7635.woff2": {
+    "component": "@fontsource/roboto-mono 4.4.5",
+    "sha256": "662d0f5b3ad81f08f739e6a2c54fd5034e531b67e9d862c68ae8e724c870295e",
+    "font": "Roboto Mono",
+    "version": "Version 3.000",
+    "license": "Apache-2.0",
+    "copyright": "Copyright 2015 The Roboto Mono Project Authors (https://github.com/googlefonts/robotomono)"
+  },
+  "pluto/roboto-mono-vietnamese-500-normal.1320bb60.woff2": {
+    "component": "@fontsource/roboto-mono 4.4.5",
+    "sha256": "49c65c0829ba622c45113b1ebfc458bf71216000675cfdc50b59c247bfae8b86",
+    "font": "Roboto Mono Medium",
+    "version": "Version 3.000",
+    "license": "Apache-2.0",
+    "copyright": "Copyright 2015 The Roboto Mono Project Authors (https://github.com/googlefonts/robotomono)"
+  },
+  "pluto/roboto-mono-vietnamese-700-normal.edb1435b.woff2": {
+    "component": "@fontsource/roboto-mono 4.4.5",
+    "sha256": "489b4fc228f632df9769e68df2d9729bc2b8bc1464d796ffbf6d4701156f189b",
+    "font": "Roboto Mono",
+    "version": "Version 3.000",
+    "license": "Apache-2.0",
+    "copyright": "Copyright 2015 The Roboto Mono Project Authors (https://github.com/googlefonts/robotomono)"
+  },
+  "pluto/tex-svg-full.b78c0ac1.js": {
+    "component": "mathjax 3.2.2",
+    "sha256": "91b4012fd6a960820e5a11116bf2ba6702a17058a96a61a8a19eaa80e313782e"
+  },
+  "plotly-2.34.0.mjs": {
+    "component": "Plotly.js 2.34.0",
+    "sha256": "be39d287b94860e1f8a695c0e3f3bde66e071b9d00708910883cae6eb3920a25"
+  },
+  "plotly-lodash.mjs": {
+    "component": "lodash 4.17.21",
+    "sha256": "ac834f571a53992f3c07ff6973f228b010c8c8b215d3e952530e4ede450de80b"
+  }
+}

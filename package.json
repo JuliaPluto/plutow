@@ -1,0 +1,17 @@
+{
+  "name": "@plutojl/pluto",
+  "version": "0.1.0",
+  "description": "Open a Pluto notebook running Julia in a browser worker.",
+  "type": "module",
+  "license": "MIT",
+  "publishConfig": { "access": "public" },
+  "repository": "github:JuliaPluto/plutow",
+  "bin": { "pluto-site": "./tools/site.mjs" },
+  "files": ["browser/", "tools/site.mjs", "distributions/catalogue.json", "NOTICE.md"],
+  "engines": { "node": ">=24" },
+  "scripts": { "test": "node tools/check.mjs", "test:browser": "node tools/browser.mjs" },
+  "dependencies": {
+    "@julialang/juliaw": "^0.2.0",
+    "@julialang/repl": "^0.2.0"
+  }
+}

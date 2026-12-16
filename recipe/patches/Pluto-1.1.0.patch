@@ -1,0 +1,82 @@
+# Reuse the resident runner, keep stdout for readiness and defer registry reads until package actions.
+--- a/src/Pluto.jl
++++ b/src/Pluto.jl
+@@ -121,11 +121,13 @@
+             "!!! note\n\tPreview versions of Julia are not fully supported by Pluto.\n\n"
+         )"
+         
+-        println()
+-        println()
+-        display(Markdown.parse(msg))
+-        println()
+-        println()
++        # The banner goes to stderr: a process started from a system image that holds Pluto runs
++        # this __init__, and a Malt worker's first line of stdout is its port.
++        println(stderr)
++        println(stderr)
++        show(stderr, MIME"text/plain"(), Markdown.parse(msg))
++        println(stderr)
++        println(stderr)
+     end
+     
+     bad_depots = filter(d -> !isabspath(expanduser(d)), DEPOT_PATH)
+--- a/src/runner/Loader.jl
++++ b/src/runner/Loader.jl
+@@ -7,7 +7,9 @@
+ 
+ 
+-begin
++if Sys.ARCH in (:wasm32, :wasm64) && Base.in_sysimage(Base.PkgId(Base.UUID("c3e4b0f8-55cb-11ea-2926-15256bba5781"), "Pluto"))
++    const PlutoRunner = Base.root_module(Base.PkgId(Base.UUID("c3e4b0f8-55cb-11ea-2926-15256bba5781"), "Pluto")).PlutoRunner
++else
+     pushfirst!(LOAD_PATH, "@stdlib")
+     import Pkg
+     popfirst!(LOAD_PATH)
+ 
+--- a/src/packages/PkgCompat.jl
++++ b/src/packages/PkgCompat.jl
+@@ -79,5 +79,12 @@
+ 
+ # 🐸 "Public API", but using PkgContext
+-load_ctx(env_dir)::PkgContext = PkgContext(;env=Pkg.Types.EnvCache(joinpath(env_dir, "Project.toml")))
++function notebook_context(; kwargs...)
++    if Sys.KERNEL === :WASI
++        return PkgContext(; registries=Pkg.Registry.RegistryInstance[], kwargs...)
++    end
++    PkgContext(; kwargs...)
++end
++
++load_ctx(env_dir)::PkgContext = notebook_context(;env=Pkg.Types.EnvCache(joinpath(env_dir, "Project.toml")))
+ 
+ # 🐸 "Public API", but using PkgContext
+@@ -92,5 +99,5 @@
+ 
+ # 🐸 "Public API", but using PkgContext
+-create_empty_ctx()::PkgContext = load_ctx!(PkgContext(), TempDirInScratch.tempdir())
++create_empty_ctx()::PkgContext = load_ctx!(notebook_context(), TempDirInScratch.tempdir())
+ 
+ # ⚠️ Internal API with fallback
+@@ -298,6 +305,6 @@
+ # Initial fill of registry cache
+ function __init__()
+-    refresh_registry_cache()
+-    global global_ctx=PkgContext()
++    Sys.KERNEL === :WASI || refresh_registry_cache()
++    global global_ctx=notebook_context()
+ end
+ 
+--- a/src/webserver/WebServer.jl
++++ b/src/webserver/WebServer.jl
+@@ -351,4 +351,5 @@
+     # Start this in the background, so that the first notebook launch (which will trigger registry update) will be faster
+     initial_registry_update_task = @asynclog withtoken(pkg_token) do
++        Sys.KERNEL === :WASI && return
+         will_update = !PkgCompat.check_registry_age()
+         PkgCompat.update_registries(; force = false)
+--- a/src/webserver/Static.jl
++++ b/src/webserver/Static.jl
+@@ -79,3 +79,4 @@
+ function is_pluto_dev()
++    Sys.KERNEL === :WASI && return false
+     if found_is_pluto_dev[] !== nothing
+         return found_is_pluto_dev[]

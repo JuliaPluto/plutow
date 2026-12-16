@@ -1,0 +1,35 @@
+# Serve the plotting modules locally and avoid loading remote clipboard code.
+--- a/src/show.jl
++++ b/src/show.jl
+@@ -1,8 +1,7 @@
+ function _show(pp::PlutoPlot; script_id = "pluto-plotly-div", ver = get_plotly_version())
+ @htl """
+ 	<script id=$(script_id)>
+-        // We add lodash as an import (currently this makes PlutoPlotly not work offline, to be fixed in a next release)
+-        const _ = await import('https://cdn.jsdelivr.net/npm/lodash-es@4.17.21/+esm')
++        const { default: _ } = await import(new URL("./plotly-lodash.mjs", document.baseURI).href)
+ 
+ 		// We start by putting all the variable interpolation here at the beginning
+ 		// We have to convert all typedarrays in the layout to normal arrays. See Issue #25
+@@ -24,7 +23,7 @@
+ 
+ 
+ 		// Load the plotly library
+-		const Plotly = $(get_plotly_import(ver, "hybrid"))
++		const { default: Plotly } = await import(new URL("./plotly-" + $(string(ver)) + ".mjs", document.baseURI).href)
+ 
+ 		// Check if we have to force local mathjax font cache
+ 		if ($(force_pluto_mathjax_local()) && window?.MathJax?.config?.svg?.fontCache === 'global') {
+--- a/src/script_contents/clipboard.jl
++++ b/src/script_contents/clipboard.jl
+@@ -3,10 +3,6 @@
+ function delay(ms) {
+   return new Promise((resolve) => setTimeout(resolve, ms));
+ }
+-
+-// We import interact for dragging/resizing
+-const { default: interact } = await import('https://esm.sh/interactjs@1.10.19')
+-
+ 
+ function getImageOptions() {
+   const o = plot_obj.config.toImageButtonOptions ?? {};
